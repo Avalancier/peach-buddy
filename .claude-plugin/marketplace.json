@@ -1,0 +1,5 @@
+{
+  "name": "peach-buddy",
+  "owner": { "name": "Avalancier" },
+  "plugins": [{ "name": "peach-buddy", "source": "./" }]
+}

@@ -1,0 +1,1 @@
+{ "name": "peach-buddy", "version": "0.1.0", "description": "A peach pixel buddy beside the chat that reacts to what Claude is doing", "types": "./types/index.d.ts" }
