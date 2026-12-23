@@ -1,14 +1,16 @@
 # Peach buddy
 
-A tiny peach pixel-art buddy that lives in a panel beside your Claude Code chat and reacts to what Claude is doing:
+A little peach pixel-art buddy that roams over your Claude Code chat and reacts to what Claude is doing:
 
-- bobs with thinking dots while Claude reads your message
-- hops and waves while Claude runs tools
+- walks and jumps around the chat area, standing on lines of text and hopping off any it covers
+- shows thinking dots while Claude reads your message, and hurries about while Claude runs tools
 - shakes and sweats when a command fails
-- does a random dance (bounce, spin, sway, squish or jump) when Claude finishes a reply
+- does a random dance when Claude finishes a reply
 - falls asleep after 90 seconds of quiet
 
-Press **Pet** for hearts or **Dance** for a move. Type `/buddy` to bring the panel back if you close it. The animation is smooth vector pixel art in the Claude desktop app; the terminal shows a small text face instead.
+Drag it to pick it up and drop it somewhere else. Click it to pet it. Type `/buddy` to hide it or call it back.
+
+It roams in the Code tab of the Claude desktop app. The terminal shows a small text face beside the prompt instead.
 
 ## Install
 
